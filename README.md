@@ -1,6 +1,6 @@
 <!-- ===================== ANIMATED BANNER ===================== -->
 <p align="center">
-  <img src="banner.gif" alt="Mohamed Ahmed Banner" width="100%" />
+  <img src="Mohamed_Ahmed_GitHub_Banner.svg" alt="Mohamed Ahmed Banner" width="100%" />
 </p>
 
 <!-- ===================== TYPING ANIMATION ===================== -->
