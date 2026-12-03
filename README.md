@@ -50,8 +50,7 @@ Full-Stack Developer with **2 years of experience** in web development, speciali
 ### 🗄️ Database
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mssql" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
 </p>
 
 ### 🛠️ Tools & Technologies
