@@ -142,7 +142,7 @@ A responsive e-commerce frontend application.
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="mailto:mohamed.ahmed.rmma@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-22D3EE?style=for-the-badge" alt="Email" />
+    <img src="https://img.shields.io/badge/" alt="Email" />
   </a>
 </p>
 
