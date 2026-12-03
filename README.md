@@ -14,7 +14,6 @@
 <p align="center">
   <a href="https://mohamed-ahmed.pages.dev/">Portfolio</a> ·
   <a href="https://linkedin.com/in/mohamed-ahmed-14r">LinkedIn</a> ·
-  <a href="https://github.com/mohamed-ahmed147">GitHub</a> ·
   <a href="mailto:mohamed.ahmed.rmma@gmail.com">Email</a>
 </p>
 
