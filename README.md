@@ -69,45 +69,140 @@ Full-Stack Developer with **2 years of experience** in web development, speciali
 - Agile / Scrum Fundamentals
 
 ---
-
 ## 🚀 Featured Projects
 
-### 1. Marsad — Urban Indicators Platform
+### 1. Marsad — Urban Observatories Management Platform
 
-**Full-Stack Development | Angular & .NET**
+**Full-Stack Development | Angular, C# & .NET 8**
 
-A web application for managing urban indicators and operational data.
+A web-based platform developed for managing urban observatory data and indicators for a Saudi organization. The system helps manage urban data, process indicators, generate analytical reports, and organize employee access and permissions.
 
-- Developed responsive Angular interfaces.
-- Integrated frontend components with .NET Web APIs.
-- Implemented data tables, search, and filtering.
-- Worked on reporting and analytical data presentation.
-- Contributed to employee management and role-based permissions.
-- Worked with SQL Server and Entity Framework Core.
+**Key Features & Contributions**
+
+- **Urban Indicators Management:** Developed interfaces for displaying and managing urban indicators and related data.
+- **Dashboard & Data Presentation:** Built responsive dashboard interfaces and structured data tables.
+- **Data Processing:** Contributed to business logic for indicator calculations and automated data processing.
+- **Search & Filtering:** Implemented search and filtering functionality to help users navigate large datasets.
+- **Reports & Analytics:** Worked on report generation and the presentation of analytical and statistical results.
+- **Employee Management:** Contributed to employee account management and administrative interfaces.
+- **Role-Based Access Control:** Implemented frontend permission handling based on employee roles.
+- **API Integration:** Integrated Angular components with backend RESTful APIs.
+- **Backend Collaboration:** Worked with C# and ASP.NET Core Web APIs and supported backend development tasks.
+
+**Technologies**
+
+Angular, TypeScript, JavaScript, C#, ASP.NET Core, .NET 8, RESTful APIs, SQL Server, Entity Framework Core, HTML5, CSS3, Bootstrap.
+
+---
 
 ### 2. Gym Management System
 
-**Backend Development | C# & .NET**
+**Backend Development | C#, ASP.NET Core MVC & .NET 9**
 
-A gym management application built using .NET technologies.
+A gym management web application designed to organize daily gym operations, including members, trainers, membership plans, subscriptions, and training sessions. The application follows a layered architecture to separate presentation, business logic, and data access responsibilities.
 
-- Member management.
-- Plans and subscriptions management.
-- Trainer and session management.
-- Layered application architecture.
-- SQL Server database integration.
+**Key Features**
 
-### 3. FreshCart — E-Commerce Frontend
+- **Member Management:** Create, view, update, and manage member records.
+- **Trainer Management:** Manage trainer information and records.
+- **Plans Management:** Create and manage gym membership plans.
+- **Membership Management:** Handle member subscriptions and their associated plans.
+- **Session Management:** Organize and manage training sessions.
+- **Authentication & Authorization:** Implemented user authentication and role-based access using ASP.NET Core Identity.
+- **Role Management:** Support different access levels, including SuperAdmin and Admin.
+- **Database Management:** Store and retrieve application data using SQL Server and Entity Framework Core.
+- **Data Access Layer:** Use repositories to organize database operations.
+- **Dependency Injection:** Register and manage application services and dependencies.
 
-**Frontend Development | Angular**
+**Architecture & Design Patterns**
 
-A responsive e-commerce frontend application.
+- Three-Layer Architecture:
+  - **Presentation Layer (PL):** MVC controllers and views.
+  - **Business Logic Layer (BLL):** Application services and business rules.
+  - **Data Access Layer (DAL):** Entities, DbContext, and repositories.
+- Generic Repository Pattern.
+- Unit of Work Pattern.
+- Entity Framework Core Code-First.
+- AutoMapper for object mapping.
 
-- Responsive user interface.
-- Product browsing and shopping experience.
-- Component-based frontend development.
-- Modern web technologies.
+**Technologies**
 
+C#, .NET 9, ASP.NET Core MVC, Entity Framework Core, SQL Server, ASP.NET Core Identity, AutoMapper, Bootstrap, HTML5, CSS3.
+
+🔗 [GitHub Repository](https://github.com/mohamed-ahmed147/GymManagementSystem-main) · [Live Demo](http://gym-management-mohamed.runasp.net/)
+
+---
+
+### 3. FreshCart — E-Commerce Web Application
+
+**Frontend Development | Angular 19 & TypeScript**
+
+A modern and responsive e-commerce web application that provides a complete shopping experience, including product browsing, categories, brands, shopping cart, wishlist, authentication, checkout, and order management.
+
+**Key Features**
+
+- **Product Catalog:** Browse products and view individual product details.
+- **Categories & Brands:** Explore products through categories and brands.
+- **Search:** Search for products and find relevant results.
+- **Shopping Cart:** Add, remove, and update cart items.
+- **Wishlist:** Add and remove products from the wishlist.
+- **Authentication:** User registration, login, and logout.
+- **Route Protection:** Protect authenticated and guest-only routes using Angular route guards.
+- **Checkout & Payment:** Implement checkout flow and payment integration.
+- **Order Management:** View and manage customer orders.
+- **Account Management:** Change password, forgot password, and reset password.
+- **API Integration:** Retrieve and manage application data through HTTP requests and Angular services.
+- **Error Handling:** Handle HTTP errors, loading states, and user notifications.
+- **Responsive Design:** Build layouts for desktop, laptop, tablet, and mobile screens.
+
+**Architecture & Implementation**
+
+- Reusable Angular components.
+- Dedicated services for authentication, products, categories, brands, cart, wishlist, and payments.
+- Angular Router for client-side navigation.
+- HTTP Interceptors for request handling, authentication-related requests, loading states, and errors.
+- Interfaces and pipes for reusable application logic.
+- Route Guards for access control.
+
+**Technologies**
+
+Angular 19, TypeScript, JavaScript, HTML5, SCSS, Tailwind CSS, Bootstrap, RxJS, Angular Router, Angular HttpClient, Font Awesome, ngx-toastr, ngx-spinner, Flowbite.
+
+🔗 [GitHub Repository](https://github.com/mohamed-ahmed147/freshCart) · [Live Demo](https://mohamed-ahmed147.github.io/freshCart/)
+
+---
+
+### 4. MovieApp — Movie Discovery Platform
+
+**Frontend Development | Angular & TMDB API**
+
+A responsive movie discovery web application built with Angular and integrated with The Movie Database (TMDB) REST API. The application allows users to explore movies, browse different genres, search for specific titles, and view detailed movie information.
+
+**Key Features**
+
+- **Movie Discovery:** Browse movie collections using dynamically retrieved data.
+- **Movie Categories:** Explore different movie categories and collections.
+- **Genre Exploration:** Browse movies by genre through dedicated genre pages.
+- **Movie Search:** Search for movies by title and display matching results.
+- **Movie Details:** Navigate to individual movie pages and view available movie information.
+- **Dynamic Data:** Retrieve and display movie information and posters from TMDB.
+- **API Integration:** Connect to TMDB REST API to fetch movie data.
+- **Responsive UI:** Provide a consistent browsing experience across desktop, tablet, and mobile devices.
+
+**Architecture & Implementation**
+
+- Component-based Angular architecture.
+- Dedicated services for TMDB API communication and movie data retrieval.
+- Angular HttpClient for asynchronous HTTP requests.
+- RxJS for handling asynchronous data streams.
+- Angular Router for navigation between movie listings, genres, and details.
+- Reusable components and maintainable application structure.
+
+**Technologies**
+
+Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, RxJS, Angular Router, Angular HttpClient, Font Awesome, TMDB REST API.
+
+🔗 [GitHub Repository](https://github.com/mohamed-ahmed147/MovieApp) · [Live Demo](https://mohamed-ahmed147.github.io/MovieApp/)
 <p align="center">
   <a href="https://mohamed-ahmed.pages.dev/">
     <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-6558F5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore portfolio" />
