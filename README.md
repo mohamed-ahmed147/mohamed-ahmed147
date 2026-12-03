@@ -118,9 +118,8 @@ A responsive e-commerce frontend application.
 
 ## 📊 GitHub Statistics
 
-<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamed-ahmed147&show_icons=true&hide_border=true&bg_color=0D1528&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ahmed147&layout=compact&hide_border=true&bg_color=0D1528&title_color=A78BFA&text_color=C9D1D9" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ahmed147&layout=compact&hide_border=true&bg_color=0D1528&title_color=A78BFA&text_color=C9D1D9" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -132,17 +131,14 @@ A responsive e-commerce frontend application.
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://mohamed-ahmed.pages.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6558F5?style=for-the-badge&logo=googlechrome" alt="Portfolio" />
+ <a href="https://mohamed-ahmed.pages.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6558F5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/mohamed-ahmed-14r">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/mohamed-ahmed147">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="mailto:mohamed.ahmed.rmma@gmail.com">
-    <img src="https://img.shields.io/badge/" alt="Email" />
+    <a href="mailto:mohamed.ahmed.rmma@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-22D3EE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
