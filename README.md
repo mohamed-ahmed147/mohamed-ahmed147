@@ -133,16 +133,16 @@ A responsive e-commerce frontend application.
 
 <p align="center">
   <a href="https://mohamed-ahmed.pages.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6558F5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6558F5?style=for-the-badge&logo=googlechrome" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/mohamed-ahmed-14r">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="https://github.com/mohamed-ahmed147">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="mailto:mohamed.ahmed.rmma@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-22D3EE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-22D3EE?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </p>
 
