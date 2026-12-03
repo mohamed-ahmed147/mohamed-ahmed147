@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=900&height=55&lines=Full-Stack+Developer;Angular+%7C+TypeScript+%7C+JavaScript;C%23+%7C+.NET+8+%7C+ASP.NET+Core;SQL+Server+%7C+Entity+Framework+Core;Building+Web+Applications+%26+REST+APIs" alt="Typing introduction" />
 </p>
 
-<h1 align="center">Hi, I'm Mohamed Ahmed 👋</h1>
+<h1 align="center">Hi, I'm Mohamed Ahmed </h1>
 <h3 align="center">Full-Stack Developer | Angular & .NET</h3>
 
 <p align="center">
