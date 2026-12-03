@@ -36,7 +36,7 @@ Full-Stack Developer with **2 years of experience** in web development, speciali
 ### 🎨 Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,vue,html,css,bootstrap" alt="Frontend skills" />
+<img src="https://skillicons.dev/icons?i=angular,ts,js,vue,html,css,bootstrap,tailwind" alt="Frontend skills" />
 </p>
 
 ### ⚙️ Backend Development
