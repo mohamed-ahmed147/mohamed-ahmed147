@@ -118,8 +118,9 @@ A responsive e-commerce frontend application.
 
 ## 📊 GitHub Statistics
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamed-ahmed147&show_icons=true&hide_border=true&bg_color=0D1528&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ahmed147&layout=compact&hide_border=true&bg_color=0D1528&title_color=A78BFA&text_color=C9D1D9" alt="Top languages" />
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=mohamed-ahmed147&show_icons=true&hide_border=true&bg_color=0D1528&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohamed-ahmed147&layout=compact&hide_border=true&bg_color=0D1528&title_color=A78BFA&text_color=C9D1D9" alt="Most used languages" />
 </p>
 
 <p align="center">
